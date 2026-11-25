@@ -93,4 +93,6 @@ Established series that show what good leveled writing looks like.
 
 PRs welcome, see [CONTRIBUTING.md](CONTRIBUTING.md). Keep entries relevant to creating, finding, or reading graded material for language learners, with official links and one-line blurbs.
 
+If this list is useful to you, a star helps other writers find it.
+
 This list is curated by the ImagineYourBook team; other tools are included on merit.
