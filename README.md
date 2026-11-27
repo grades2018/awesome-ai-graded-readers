@@ -84,6 +84,7 @@ Established series that show what good leveled writing looks like.
 ## Related Lists
 
 - [Awesome Lists for Writers and Self-Publishers](https://github.com/grades2018/awesome-lists-for-writers) - Hub of curated lists for writing, editing, publishing, and marketing books.
+- [Awesome AI Study Guides](https://github.com/grades2018/awesome-ai-study-guides) - AI tools for turning course notes and readings into study guides and flashcards.
 - [Awesome Language Learning (Vuizur)](https://github.com/Vuizur/awesome-language-learning) - Large list of language learning resources and tools.
 - [Awesome Japanese](https://github.com/yudataguy/awesome-japanese) - Resources for learning Japanese.
 - [German Learning Tools](https://github.com/awesome-german/learning-tools) - Curated tools for learning German.
