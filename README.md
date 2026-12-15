@@ -33,6 +33,7 @@ Leveled or learner-friendly texts with built-in translation and audio.
 
 - [Beelinguapp](https://beelinguapp.com/) - Parallel-text stories and audiobooks shown side by side in two languages.
 - [Du Chinese](https://duchinese.net/) - Graded Mandarin stories and articles from newbie to master, with audio and pinyin.
+- [JLPT Read](https://jlptread.com/) - Graded Japanese stories (JLPT N5–N1) with toggleable furigana, narration audio, tap-to-lookup glosses, and free browser study tools (freemium; daily stories and tools free).
 - [LingQ](https://www.lingq.com/) - Reading and listening library that also imports your own texts and tracks known words.
 - [Readlang](https://readlang.com/) - Web reader with click-to-translate and automatic flashcards for any text you import.
 - [Satori Reader](https://www.satorireader.com/) - Japanese stories written for learners, with audio, explanations, and furigana control.
