@@ -36,6 +36,7 @@ Leveled or learner-friendly texts with built-in translation and audio.
 - [JLPT Read](https://jlptread.com/) - Graded Japanese stories (JLPT N5–N1) with toggleable furigana, narration audio, tap-to-lookup glosses, and free browser study tools (freemium; daily stories and tools free).
 - [LingQ](https://www.lingq.com/) - Reading and listening library that also imports your own texts and tracks known words.
 - [Readlang](https://readlang.com/) - Web reader with click-to-translate and automatic flashcards for any text you import.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Satori Reader](https://www.satorireader.com/) - Japanese stories written for learners, with audio, explanations, and furigana control.
 - [The Chairman's Bao](https://www.thechairmansbao.com/) - Graded Chinese news lessons sorted by HSK level.
 
