@@ -56,6 +56,7 @@ Check whether a generated text actually matches the intended level.
 
 - ⭐ [Text Inspector](https://textinspector.com/) - English text analyser with CEFR word levels, lexical diversity, and readability scores.
 - [English Profile](https://www.englishprofile.org/) - Research program behind the English Vocabulary Profile, which maps words and meanings to CEFR levels.
+- [Graded Reader Level Estimator](https://github.com/grades2018/graded-reader-level-estimator) - Open-source offline browser tool and Node.js CLI that estimates English CEFR reading level (A1 to C1+) and flags sentences or words above a target band, with a [live version](https://grades2018.github.io/graded-reader-level-estimator/).
 - [Lextutor VocabProfile](https://www.lextutor.ca/vp/) - Free tool that splits a text into frequency bands to show how many words are beyond a learner.
 
 ## Free Leveled Reading
