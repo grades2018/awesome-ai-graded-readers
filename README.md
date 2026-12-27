@@ -46,6 +46,7 @@ Free tools for reading generated or imported books with lookups and vocabulary t
 - ⭐ [Lute v3](https://github.com/LuteOrg/lute-v3) - Learning Using Texts: self-hosted reader that tracks the status of every word you meet.
 - [Anki](https://apps.ankiweb.net/) - Open-source spaced repetition flashcards for the vocabulary you collect while reading.
 - [calibre](https://calibre-ebook.com/) - E-book manager and converter for organizing EPUB readers and sending them to devices.
+- [KanaPanel](https://github.com/elgansayer/KanaPanel) - Manga reader made for low vision that uses AI to turn your own Japanese PDF or images into large, word-spaced kana with word lookups and Anki export (free to self-host with your own Gemini key; the hosted site needs a Google sign-in and has paid packs).
 - [KOReader](https://koreader.rocks/) - Open-source e-reader app with dictionary lookups and vocabulary builder.
 - [Learning with Texts](https://github.com/HugoFara/learning-with-texts) - Actively maintained app stemmed from the classic LWT for reading foreign texts with word status and lookups.
 - [Yomitan](https://github.com/yomidevs/yomitan) - Pop-up dictionary browser extension, popular for reading Japanese and other languages.
